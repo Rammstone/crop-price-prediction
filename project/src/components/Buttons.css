@@ -1,0 +1,14 @@
+#FdUpBtn, #FdDownBtn, #UpBtn, #DownBtn{
+    height: 60px;
+    display: block;
+    margin: 10px auto ;
+    transition: transform 1s ease-in-out;
+}
+
+#DownBtn:hover{
+    transform: translateY(10px);
+}
+
+#UpBtn:hover{
+    transform: translateY(-10px);
+}

@@ -1,0 +1,44 @@
+#NavEles{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    margin-top: 0;
+    margin-bottom: 0;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+#NavEles li{
+    padding: 0px 20px;
+}
+
+#navigator a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-weight: 500;
+    margin: 35px;
+}
+
+#navigator a:hover{
+    text-decoration: underline;
+    color: #39e63c;
+    transition: 1s;
+}
+
+#NavBar{
+    width: max-content;
+    /* display: block; */
+    background-color: #c4f2df;
+    /* margin-top: 45px;
+    margin-right: 30px; */
+    border-radius: 30px;
+}
+
+#Header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #393e46;
+}

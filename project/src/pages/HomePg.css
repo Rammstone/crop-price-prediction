@@ -1,0 +1,35 @@
+#homeOverlay{
+    background-image: url("../images/HomePgBackground.gif");
+    background-size: cover;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+#homeOverlay h1{
+    background-color: rgba(88, 88, 88, 0.3);
+    margin: 0 auto;
+    position: relative;
+    text-align: center;
+    color: white;
+    display: block;
+}
+
+#PageHeader{
+    display: flex;
+    flex-direction: row;
+    align-items:center;
+    justify-content: space-between;
+    margin-right: 30px;
+}
+
+#Logo
+{
+    height: 100px;
+}
+
+#HomePg{
+    overflow: hidden;
+}
+

@@ -1,0 +1,90 @@
+/* Reset styles */
+/* body, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  } */
+  
+  /* body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, #4caf50, #8bc34a), url('../images/crop_price_bg.webp') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+  } */
+
+  #PredictionPg{
+    background-image: url("../images/PredictionBg.gif");
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 12px;
+    /* width: 400px; */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 400px;
+  }
+  
+  .container h1 {
+    text-align: center;
+    color: #333;
+    /* margin-bottom: 20px;
+    margin-top: 10px; */
+    font-size: 55px;
+  }
+
+  label {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0 5px;
+    color: #555;
+    font-size: 30px;
+  }
+  
+  input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+  }
+
+  input{
+    width: 519.73px;
+  }
+  
+  input:focus, select:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(40, 167, 69, 0.5);
+  }
+  
+  button {
+    width: max-content;
+    padding: 10px 17px;
+    background-color: #28a745;
+    border: none;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 auto;
+  }
+  
+  button:hover {
+    background-color: #218838;
+  }
+  
